@@ -2,6 +2,8 @@
 
 An [Übersicht](https://github.com/felixhageloh/uebersicht) widget that keeps the Mac awake with `caffeinate`, with timed sessions.
 
+![Screenshot](screenshot.png)
+
 ## What it does
 
 - One **Start/Stop** button for the keep-awake session.
