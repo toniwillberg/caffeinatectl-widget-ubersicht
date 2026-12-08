@@ -1,0 +1,32 @@
+{
+  "top": 440,
+  "left": 20,
+  "width": 290,
+  "refreshInterval": 5000,
+  "binary": "",
+  "terminal": "Terminal",
+  "label": "CaffeinateCTLW",
+  "exclude": [],
+  "blur": false,
+  "colors": {
+    "light": {
+      "background": "#ffffff",
+      "foreground": "#000000",
+      "backgroundOpacity": 0.55
+    },
+    "dark": {
+      "background": "#000000",
+      "foreground": "#ffffff",
+      "backgroundOpacity": 0.75
+    },
+    "accents": {
+      "running": "#2fbf71",
+      "busy": "#dca212",
+      "broken": "#f24b7d"
+    }
+  },
+  "fontFamily": [
+    "system-ui"
+  ],
+  "fontSize": 12
+}
