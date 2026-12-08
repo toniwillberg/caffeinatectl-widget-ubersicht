@@ -4,9 +4,7 @@
   "width": 290,
   "refreshInterval": 5000,
   "binary": "",
-  "terminal": "Terminal",
   "label": "CaffeinateCTLW",
-  "exclude": [],
   "blur": false,
   "colors": {
     "light": {
