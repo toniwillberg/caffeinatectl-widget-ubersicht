@@ -1,6 +1,6 @@
 WIDGET := CaffeinateCTLW.widget
 ZIP    := $(WIDGET).zip
-FILES  := index.jsx config.json widget.json LICENSE
+FILES  := index.jsx config.json widget.json LICENSE screenshot.png
 
 # Fixed timestamp for every entry, so repeated builds of the same sources
 # produce a byte-identical archive and the published checksum stays valid.
